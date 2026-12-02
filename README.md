@@ -9,7 +9,7 @@ The inner ring pivots inside the fixed outer ring. The top platform
 pivots on a second axis at 90° to the first. A counterweight hangs
 below the platform, and a removable threaded stopper holds it in place.
 
-![Dimensioned drawing of the base, legs, and outer ring](Parts_images/3DPP%20PROJECT1.png)
+![Dimensioned drawing of the base, legs, and outer ring](Parts_images/project_image.png)
 
 ## Models and drawings
 
